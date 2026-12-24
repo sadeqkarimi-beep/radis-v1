@@ -1,0 +1,6 @@
+{
+  "name": "شرکت بازرگانی و توسعه کسب‌وکار رادیس",
+  "description": "شریک مطمئن کسب‌وکارهای بین‌المللی در مسیر واردات تخصصی، صادرات، توسعه کسب‌وکار، سرمایه‌گذاری و لجستیک یکپارچه.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,80 @@
+/* ==========================================================================
+   IRANSans (ایران‌سنس) @font-face Declarations
+   --------------------------------------------------------------------------
+   IRANSans is a commercial/licensed Persian typeface.
+   Do NOT hotlink it from unreliable third-party CDNs.
+
+   Place your licensed IRANSans font files inside:
+     public/fonts/
+   Expected filenames (relative to this stylesheet):
+     - IRANSansWeb_Light.woff2   / .ttf  (weight 300)
+     - IRANSansWeb.woff2         / .ttf  (weight 400)
+     - IRANSansWeb_Medium.woff2  / .ttf  (weight 500)
+     - IRANSansWeb_Bold.woff2    / .ttf  (weight 600 / 700)
+     - IRANSansWeb_Black.woff2   / .ttf  (weight 800)
+
+   Note: Relative paths (./fonts/...) work reliably on both GitHub Pages
+   (including repository subpaths) and Cloudflare Pages.
+   Until those licensed files are added, the browser falls back smoothly
+   to Vazirmatn with intact RTL layout and tabular numeral alignment.
+   ========================================================================== */
+
+@font-face {
+  font-family: 'IRANSans';
+  src:
+    url('./fonts/IRANSansWeb_Light.woff2') format('woff2'),
+    url('./fonts/IRANSansWeb_Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANSans';
+  src:
+    url('./fonts/IRANSansWeb.woff2') format('woff2'),
+    url('./fonts/IRANSansWeb.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANSans';
+  src:
+    url('./fonts/IRANSansWeb_Medium.woff2') format('woff2'),
+    url('./fonts/IRANSansWeb_Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANSans';
+  src:
+    url('./fonts/IRANSansWeb_Bold.woff2') format('woff2'),
+    url('./fonts/IRANSansWeb_Bold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANSans';
+  src:
+    url('./fonts/IRANSansWeb_Bold.woff2') format('woff2'),
+    url('./fonts/IRANSansWeb_Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANSans';
+  src:
+    url('./fonts/IRANSansWeb_Black.woff2') format('woff2'),
+    url('./fonts/IRANSansWeb_Black.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}

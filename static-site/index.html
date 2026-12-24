@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>شرکت بازرگانی و توسعه کسب‌وکار رادیس | شریک مطمئن کسب‌وکارهای بین‌المللی</title>
+    <meta
+      name="description"
+      content="شرکت بازرگانی و توسعه کسب‌وکار رادیس؛ ارائه‌دهنده خدمات تخصصی واردات، صادرات، بازاریابی بین‌المللی، لجستیک و امور گمرکی، و سرمایه‌گذاری استراتژیک."
+    />
+    <meta
+      name="keywords"
+      content="رادیس, شرکت بازرگانی رادیس, واردات تخصصی, صادرات, توسعه کسب و کار, لجستیک و گمرک, سرمایه‌گذاری بین‌المللی, بازرگانی قم"
+    />
+    <meta name="author" content="شرکت بازرگانی و توسعه کسب‌وکار رادیس" />
+    <meta name="theme-color" content="#0B1622" />
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:locale" content="fa_IR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="شرکت بازرگانی و توسعه کسب‌وکار رادیس" />
+    <meta
+      property="og:description"
+      content="شریک مطمئن کسب‌وکارهای بین‌المللی در مسیر واردات، صادرات و رشد پایدار."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="شرکت بازرگانی و توسعه کسب‌وکار رادیس" />
+    <meta
+      name="twitter:description"
+      content="واردات تخصصی، صادرات، توسعه کسب‌وکار و سرمایه‌گذاری بین‌المللی."
+    />
+
+    <!-- Fallback Persian font (Vazirmatn) while licensed IRANSans files are placed in ./fonts/ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS via CDN (Zero-build ready for GitHub Pages / Cloudflare Pages) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['IRANSans', 'Vazirmatn', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body class="bg-[#0B1622] text-[#1E293B] antialiased selection:bg-[#C59D47]/30 selection:text-[#0B1622]">
+    <!-- 1. Sticky Navigation Bar -->
+    <header
+      id="site-header"
+      class="fixed inset-x-0 top-0 z-50 transition-all duration-300 bg-[#0B1622]/55 backdrop-blur-sm border-b border-white/10"
+    >
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 h-[72px] flex items-center justify-between gap-6">
+        <!-- Brand Logo & Name -->
+        <a href="#home" class="flex items-center gap-3 shrink-0 group">
+          <span class="relative inline-block w-11 h-11 overflow-hidden rounded-[3px] shrink-0 select-none transition-transform duration-300 group-hover:scale-105" aria-hidden="true">
+            <img
+              src="./assets/radis_logo.png"
+              alt="لوگوی رسمی شرکت بازرگانی و توسعه کسب‌وکار رادیس"
+              draggable="false"
+              class="w-full h-full object-cover mix-blend-lighten brightness-110 contrast-115 pointer-events-none"
+              style="transform-origin: center center; transform: scale(2.55) translate(-2%, 13%);"
+            />
+          </span>
+          <span class="text-[15px] sm:text-base font-bold text-[#F1F5F9] whitespace-nowrap">هلدینگ رادیس</span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="منوی اصلی" class="hidden lg:flex items-center gap-4 xl:gap-6 text-[13px] xl:text-[13.5px] font-medium text-[#F1F5F9]/85">
+          <a href="#home" class="relative py-1 whitespace-nowrap hover:text-[#E0B85A] transition-colors">خانه</a>
+          <a href="#about" class="relative py-1 whitespace-nowrap hover:text-[#E0B85A] transition-colors">درباره ما</a>
+          <a href="#services" class="relative py-1 whitespace-nowrap hover:text-[#E0B85A] transition-colors">حوزه‌های فعالیت</a>
+          <a href="#subsidiaries" class="relative py-1 whitespace-nowrap hover:text-[#E0B85A] transition-colors">زیرمجموعه‌ها</a>
+          <a href="#stats" class="relative py-1 whitespace-nowrap hover:text-[#E0B85A] transition-colors">آمار و دستاوردها</a>
+          <a href="#process" class="relative py-1 whitespace-nowrap hover:text-[#E0B85A] transition-colors">فرآیند همکاری</a>
+          <a href="#contact" class="relative py-1 whitespace-nowrap hover:text-[#E0B85A] transition-colors">تماس با ما</a>
+        </nav>
+
+        <!-- Primary Action & Mobile Toggle -->
+        <div class="flex items-center gap-3 shrink-0">
+          <button
+            type="button"
+            onclick="window.radisGoToContact()"
+            class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-[13px] font-semibold text-[#0B1622] bg-gold-gradient hover:brightness-110 transition-all whitespace-nowrap rounded-[3px]"
+          >
+            درخواست مشاوره
+          </button>
+
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="باز کردن منو"
+            aria-expanded="false"
+            class="lg:hidden inline-flex items-center justify-center w-11 h-11 text-[#F1F5F9] border border-[#C59D47]/35 rounded-[3px]"
+          >
+            <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden bg-[#070F18] border-t border-[#C59D47]/20 px-5 pt-4 pb-6 shadow-2xl">
+        <nav aria-label="منوی موبایل" class="flex flex-col divide-y divide-white/10">
+          <a href="#home" class="mobile-nav-link py-3.5 text-[15px] text-[#F1F5F9]/90 hover:text-[#E0B85A]">خانه</a>
+          <a href="#about" class="mobile-nav-link py-3.5 text-[15px] text-[#F1F5F9]/90 hover:text-[#E0B85A]">درباره ما</a>
+          <a href="#services" class="mobile-nav-link py-3.5 text-[15px] text-[#F1F5F9]/90 hover:text-[#E0B85A]">حوزه‌های فعالیت</a>
+          <a href="#subsidiaries" class="mobile-nav-link py-3.5 text-[15px] text-[#F1F5F9]/90 hover:text-[#E0B85A]">زیرمجموعه‌ها</a>
+          <a href="#stats" class="mobile-nav-link py-3.5 text-[15px] text-[#F1F5F9]/90 hover:text-[#E0B85A]">آمار و دستاوردها</a>
+          <a href="#process" class="mobile-nav-link py-3.5 text-[15px] text-[#F1F5F9]/90 hover:text-[#E0B85A]">فرآیند همکاری</a>
+          <a href="#contact" class="mobile-nav-link py-3.5 text-[15px] text-[#F1F5F9]/90 hover:text-[#E0B85A]">تماس با ما</a>
+        </nav>
+        <button
+          type="button"
+          onclick="window.radisGoToContact()"
+          class="mt-5 w-full py-3 text-sm font-semibold text-[#0B1622] bg-gold-gradient rounded-[3px]"
+        >
+          درخواست مشاوره
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- 2. Hero Section -->
+      <section id="home" class="relative min-h-[100svh] flex items-start lg:items-center bg-luxury-dark overflow-hidden pt-[72px]">
+        <!-- تصویر اصلی پس‌زمینه هیرو: کره زمین نقطه‌ای با نقاط و خطوط طلایی (در دسکتاپ سمت چپ و در موبایل زیر متن‌ها) -->
+        <div class="absolute inset-x-0 bottom-0 h-[48%] min-h-[300px] sm:h-[56%] lg:inset-0 lg:h-full lg:min-h-0 parallax-layer" style="--parallax-factor: 0.12;" aria-hidden="true">
+          <img
+            src="./assets/hero_gold_globe.jpg"
+            alt="تصویر کره زمین نقطه‌ای با خطوط و نقاط طلایی نماد شبکه تجارت بین‌المللی رادیس"
+            class="w-full h-full object-cover object-left opacity-90 lg:opacity-95 lg:scale-[1.03]"
+          />
+          <div class="absolute top-0 inset-x-0 h-28 bg-gradient-to-b from-[#09131E] via-[#09131E]/60 to-transparent lg:hidden" aria-hidden="true"></div>
+          <div class="absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-[#09131E] to-transparent lg:hidden" aria-hidden="true"></div>
+        </div>
+        <div class="hidden lg:block absolute inset-0 bg-gradient-to-b from-[#070F18]/45 via-transparent to-[#09131E]/88" aria-hidden="true"></div>
+        <div class="hidden lg:block absolute inset-0 bg-gradient-to-l from-[#070F18]/92 via-[#0B1622]/42 via-[46%] to-transparent" aria-hidden="true"></div>
+        <div class="lg:hidden absolute bottom-0 inset-x-0 h-16 bg-gradient-to-t from-[#09131E]/75 to-transparent pointer-events-none" aria-hidden="true"></div>
+        <div class="absolute -top-24 -right-24 w-[480px] h-[480px] rounded-full bg-[radial-gradient(circle,rgba(197,157,71,0.1)_0%,rgba(197,157,71,0)_70%)] pointer-events-none" aria-hidden="true"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 w-full pt-12 pb-[270px] sm:pt-16 sm:pb-[340px] lg:py-28">
+          <div class="max-w-xl xl:max-w-2xl">
+            <div class="flex flex-wrap items-center gap-3 text-[13px] font-medium text-[#E0B85A] mb-6 tracking-wide">
+              <span class="section-kicker">واردات</span>
+              <span class="text-[#C59D47]/55">|</span>
+              <span>صادرات</span>
+              <span class="text-[#C59D47]/55">|</span>
+              <span>توسعه کسب‌وکار و سرمایه‌گذاری</span>
+            </div>
+
+            <h1 class="text-[clamp(2.15rem,4.4vw,3.65rem)] font-extrabold text-[#F8F6F1] leading-[1.28] mb-6 tracking-[-0.01em]">
+              شرکت بازرگانی و توسعه کسب‌وکار <span class="text-gold-gradient">رادیس</span>
+            </h1>
+            <div class="w-28 h-[2px] gold-divider-start mb-7" aria-hidden="true"></div>
+            <p class="text-[17px] sm:text-[19px] text-[#F1F5F9]/88 leading-[1.88] max-w-2xl mb-10">
+              شریک مطمئن کسب‌وکارهای بین‌المللی در مسیر واردات، صادرات و رشد پایدار؛ اتصال هوشمند ظرفیت‌های تولید و تجارت به شبکه‌های معتبر جهانی.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+              <a
+                href="#services"
+                class="sheen-hover inline-flex items-center justify-center gap-2.5 px-7 py-3.5 text-[14.5px] font-semibold text-[#0B1622] bg-gold-gradient hover:brightness-105 transition-all rounded-[3px] whitespace-nowrap"
+              >
+                <span class="relative z-10">خدمات و حوزه‌های فعالیت</span>
+              </a>
+              <button
+                type="button"
+                onclick="window.radisGoToContact()"
+                class="inline-flex items-center justify-center px-7 py-3.5 text-[14.5px] font-medium text-[#F8F6F1] border border-[#D4AF37]/50 bg-[#0B1622]/35 hover:border-[#E0B85A] hover:bg-[#C59D47]/14 shadow-[inset_0_1px_0_rgba(240,211,130,0.12)] transition-all rounded-[3px] whitespace-nowrap"
+              >
+                ارتباط با ما
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="absolute bottom-0 inset-x-0 h-px gold-divider-center opacity-60" aria-hidden="true"></div>
+      </section>
+
+      <!-- 3. About Us / Holding Overview -->
+      <section id="about" class="relative bg-luxury-cream text-[#1E293B] py-20 lg:py-28 overflow-hidden">
+        <div class="absolute inset-0 subtle-cream-grid opacity-80 pointer-events-none" aria-hidden="true"></div>
+        <div class="absolute inset-0 trade-arrows-light opacity-90 pointer-events-none" aria-hidden="true"></div>
+        <div class="absolute bottom-0 inset-x-0 h-px gold-hairline-subtle" aria-hidden="true"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-stretch">
+          <div class="lg:col-span-7 flex flex-col justify-center reveal-item">
+            <p class="section-kicker text-[13px] font-semibold text-[#8E6C1F] mb-3 tracking-wide">درباره هلدینگ رادیس</p>
+            <h2 class="text-[clamp(1.75rem,3vw,2.5rem)] font-bold text-[#0B1622] leading-[1.35] mb-5">
+              پل استراتژیک میان تجارت منطقه‌ای و <span class="text-gold-gradient-dark">بازارهای بین‌المللی</span>
+            </h2>
+            <div class="w-24 h-[2px] gold-divider-start mb-7" aria-hidden="true"></div>
+            <p class="text-[16px] text-[#283548] leading-[1.9] mb-5">
+              شرکت بازرگانی و توسعه کسب‌وکار رادیس با رویکردی نظام‌مند و مبتنی بر شناخت عمیق زنجیره تامین جهانی، به‌عنوان شریک راهبردی بنگاه‌های اقتصادی، تولیدکنندگان و سرمایه‌گذاران فعالیت می‌کند.
+            </p>
+            <p class="text-[15.5px] text-[#3F4E63] leading-[1.9] mb-10">
+              هم‌افزایی میان واحدهای تخصصی بازرگانی، لجستیک، فناوری و سرمایه‌گذاری در ساختار هلدینگ رادیس، امکان مدیریت یکپارچه پروژه‌ها و مقیاس‌پذیری پایدار کسب‌وکارها را فراهم می‌آورد.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-7 pt-8 border-t border-[#C59D47]/30">
+              <div>
+                <h3 class="text-[15.5px] font-bold text-[#0B1622] mb-2">شفافیت و اعتماد</h3>
+                <p class="text-[13.5px] text-[#435267] leading-[1.78]">پایبندی به استانداردهای حقوقی و شفافیت کامل مالی در تمامی مراحل قرارداد و تسویه.</p>
+              </div>
+              <div>
+                <h3 class="text-[15.5px] font-bold text-[#0B1622] mb-2">شبکه جهانی</h3>
+                <p class="text-[13.5px] text-[#435267] leading-[1.78]">ارتباط مستقیم با تولیدکنندگان، خطوط کشتیرانی و کارگزاران معتبر در بازارهای کلیدی جهان.</p>
+              </div>
+              <div>
+                <h3 class="text-[15.5px] font-bold text-[#0B1622] mb-2">توسعه پایدار</h3>
+                <p class="text-[13.5px] text-[#435267] leading-[1.78]">خلق ارزش بلندمدت از طریق مدیریت ریسک، بهینه‌سازی زنجیره تامین و سرمایه‌گذاری هوشمند.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex items-center reveal-item">
+            <div class="relative w-full h-full min-h-[340px] lg:min-h-[460px]">
+              <div class="absolute -bottom-4 -left-4 w-full h-full border border-[#C59D47]/50 hidden sm:block" aria-hidden="true"></div>
+              <div class="sheen-hover relative w-full h-full overflow-hidden border border-[#C59D47]/40 bg-[#0B1622] shadow-[0_24px_48px_-20px_rgba(11,22,34,0.3)]">
+                <!-- تصویر اتاق جلسات هیئت‌مدیره و دفتر مرکزی هلدینگ رادیس -->
+                <img
+                  src="./assets/about_boardroom.jpg"
+                  alt="اتاق جلسات مدیریتی هلدینگ بازرگانی رادیس"
+                  class="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-[1.03]"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#070F18]/70 via-[#0B1622]/10 to-transparent"></div>
+                <div class="absolute bottom-0 inset-x-0 px-6 py-5 border-t border-white/10 flex items-center justify-between text-[#F8F6F1]">
+                  <span class="text-[13px] font-medium">مدیریت یکپارچه تجارت و سرمایه‌گذاری</span>
+                  <span class="text-[12px] text-[#E0B85A] font-persian-num">تأسیس · ۱۳۹۸</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Core Services (Dark Navy · 9 Cards · 3x3 Desktop Grid) -->
+      <section id="services" class="relative bg-luxury-dark text-[#F1F5F9] py-20 lg:py-28 overflow-hidden">
+        <div class="absolute inset-0 trade-grid-dark opacity-45 pointer-events-none" aria-hidden="true"></div>
+        <div class="absolute top-1/3 -left-32 w-[480px] h-[480px] rounded-full bg-[radial-gradient(circle,rgba(197,157,71,0.08)_0%,rgba(197,157,71,0)_70%)] pointer-events-none" aria-hidden="true"></div>
+        <div class="absolute top-0 inset-x-0 h-px gold-divider-center opacity-55" aria-hidden="true"></div>
+        <div class="absolute bottom-0 inset-x-0 h-px gold-divider-center opacity-55" aria-hidden="true"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8">
+          <div class="max-w-2xl mb-14 reveal-item">
+            <p class="section-kicker text-[13px] font-medium text-[#E0B85A] mb-3 tracking-wide">حوزه‌های فعالیت</p>
+            <h2 class="text-[clamp(1.75rem,3vw,2.5rem)] font-bold text-[#F8F6F1] leading-[1.35] mb-4">خدمات تخصصی بازرگانی و <span class="text-gold-gradient">توسعه کسب‌وکار</span></h2>
+            <div class="w-24 h-[2px] gold-divider-start mb-5"></div>
+            <p class="text-[15.5px] text-[#F1F5F9]/82 leading-[1.88]">از واردات و صادرات تا کوچینگ، برندینگ، آموزش تخصصی، راه‌اندازی صنعتی و تأمین مواد اولیه؛ هر ۹ محور تخصصی رادیس با استاندارد واحد کیفیت اجرا می‌شوند.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
+            <!-- 01 -->
+            <article class="reveal-item luxury-card-dark sheen-hover group flex flex-col p-7">
+              <div class="flex items-center justify-between mb-6">
+                <div class="luxury-icon-tile w-12 h-12 flex items-center justify-center rounded-[3px] transition-transform duration-300 group-hover:scale-105">
+                  <svg class="w-6 h-6 text-[#E0B85A]" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M12 10v4"/><path d="M12 2v3"/></svg>
+                </div>
+                <span class="text-[13px] font-semibold text-[#E0B85A] font-persian-num">۰۱</span>
+              </div>
+              <h3 class="text-[18px] font-bold text-[#F8F6F1] mb-3 leading-[1.45]">واردات تخصصی</h3>
+              <p class="text-[14px] text-[#F1F5F9]/76 leading-[1.8] mb-6 flex-1">تامین کالا، مواد اولیه و تجهیزات از بازارهای جهانی با بهترین شرایط تجاری و تضمین اصالت.</p>
+              <button type="button" onclick="window.radisGoToContact('واردات تخصصی')" class="self-start text-[13px] font-semibold text-[#E0B85A] group-hover:text-[#F8F6F1] transition-colors">درخواست مشاوره این حوزه ←</button>
+            </article>
+
+            <!-- 02 -->
+            <article class="reveal-item luxury-card-dark sheen-hover group flex flex-col p-7">
+              <div class="flex items-center justify-between mb-6">
+                <div class="luxury-icon-tile w-12 h-12 flex items-center justify-center rounded-[3px] transition-transform duration-300 group-hover:scale-105">
+                  <svg class="w-6 h-6 text-[#E0B85A]" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                </div>
+                <span class="text-[13px] font-semibold text-[#E0B85A] font-persian-num">۰۲</span>
+              </div>
+              <h3 class="text-[18px] font-bold text-[#F8F6F1] mb-3 leading-[1.45]">صادرات و بازاریابی بین‌المللی</h3>
+              <p class="text-[14px] text-[#F1F5F9]/76 leading-[1.8] mb-6 flex-1">توسعه بازار محصولات ایرانی و معرفی هدفمند آن‌ها به شبکه‌های توزیع و خریداران عمده خارجی.</p>
+              <button type="button" onclick="window.radisGoToContact('صادرات و بازاریابی بین‌المللی')" class="self-start text-[13px] font-semibold text-[#E0B85A] group-hover:text-[#F8F6F1] transition-colors">درخواست مشاوره این حوزه ←</button>
+            </article>
+
+            <!-- 03 -->
+            <article class="reveal-item luxury-card-dark sheen-hover group flex flex-col p-7">
+              <div class="flex items-center justify-between mb-6">
+                <div class="luxury-icon-tile w-12 h-12 flex items-center justify-center rounded-[3px] transition-transform duration-300 group-hover:scale-105">
+                  <svg class="w-6 h-6 text-[#E0B85A]" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>
+                </div>
+                <span class="text-[13px] font-semibold text-[#E0B85A] font-persian-num">۰۳</span>
+              </div>
+              <h3 class="text-[18px] font-bold text-[#F8F6F1] mb-3 leading-[1.45]">توسعه کسب‌وکار و سرمایه‌گذاری</h3>
+              <p class="text-[14px] text-[#F1F5F9]/76 leading-[1.8] mb-6 flex-1">مشاوره استراتژیک، مشارکت در پروژه‌های سودآور و جذب سرمایه برای مقیاس‌پذیری پایدار.</p>
+              <button type="button" onclick="window.radisGoToContact('توسعه کسب‌وکار و سرمایه‌گذاری')" class="self-start text-[13px] font-semibold text-[#E0B85A] group-hover:text-[#F8F6F1] transition-colors">درخواست مشاوره این حوزه ←</button>
+            </article>
+
+            <!-- 04 -->
+            <article class="reveal-item luxury-card-dark sheen-hover group flex flex-col p-7">
+              <div class="flex items-center justify-between mb-6">
+                <div class="luxury-icon-tile w-12 h-12 flex items-center justify-center rounded-[3px] transition-transform duration-300 group-hover:scale-105">
+                  <svg class="w-6 h-6 text-[#E0B85A]" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 7.7c0-.6-.4-1.2-.8-1.5l-6.3-3.9a1.72 1.72 0 0 0-1.7 0l-10.3 6c-.5.2-.9.8-.9 1.4v6.6c0 .5.4 1.2.8 1.5l6.3 3.9a1.72 1.72 0 0 0 1.7 0l10.3-6c.5-.3.9-1 .9-1.5Z"/><path d="M10 21.9V14L2.1 9.1"/><path d="m10 14 11.9-6.9"/><path d="M14 19.8v-8.1"/><path d="M18 17.5V9.4"/></svg>
+                </div>
+                <span class="text-[13px] font-semibold text-[#E0B85A] font-persian-num">۰۴</span>
+              </div>
+              <h3 class="text-[18px] font-bold text-[#F8F6F1] mb-3 leading-[1.45]">لجستیک و امور گمرکی</h3>
+              <p class="text-[14px] text-[#F1F5F9]/76 leading-[1.8] mb-6 flex-1">حمل‌ونقل بین‌المللی چندوجهی، ترخیص تخصصی کالا و مدیریت یکپارچه زنجیره تامین تا مقصد.</p>
+              <button type="button" onclick="window.radisGoToContact('لجستیک و امور گمرکی')" class="self-start text-[13px] font-semibold text-[#E0B85A] group-hover:text-[#F8F6F1] transition-colors">درخواست مشاوره این حوزه ←</button>
+            </article>
+
+            <!-- 05 -->
+            <article class="reveal-item luxury-card-dark sheen-hover group flex flex-col p-7">
+              <div class="flex items-center justify-between mb-6">
+                <div class="luxury-icon-tile w-12 h-12 flex items-center justify-center rounded-[3px] transition-transform duration-300 group-hover:scale-105">
+                  <svg class="w-6 h-6 text-[#E0B85A]" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                </div>
+                <span class="text-[13px] font-semibold text-[#E0B85A] font-persian-num">۰۵</span>
+              </div>
+              <h3 class="text-[18px] font-bold text-[#F8F6F1] mb-3 leading-[1.45]">کوچ و مشاوره کسب‌وکار</h3>
+              <p class="text-[14px] text-[#F1F5F9]/76 leading-[1.8] mb-6 flex-1">همراهی تخصصی با مدیران و بنیان‌گذاران برای عارضه‌یابی، تصمیم‌گیری استراتژیک و رشد هدفمند سازمان.</p>
+              <button type="button" onclick="window.radisGoToContact('کوچ و مشاوره کسب‌وکار')" class="self-start text-[13px] font-semibold text-[#E0B85A] group-hover:text-[#F8F6F1] transition-colors">درخواست مشاوره این حوزه ←</button>
+            </article>
+
+            <!-- 06 -->
+            <article class="reveal-item luxury-card-dark sheen-hover group flex flex-col p-7">
+              <div class="flex items-center justify-between mb-6">
+                <div class="luxury-icon-tile w-12 h-12 flex items-center justify-center rounded-[3px] transition-transform duration-300 group-hover:scale-105">
+                  <svg class="w-6 h-6 text-[#E0B85A]" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                </div>
+                <span class="text-[13px] font-semibold text-[#E0B85A] font-persian-num">۰۶</span>
+              </div>
+              <h3 class="text-[18px] font-bold text-[#F8F6F1] mb-3 leading-[1.45]">برندینگ و مارکتینگ</h3>
+              <p class="text-[14px] text-[#F1F5F9]/76 leading-[1.8] mb-6 flex-1">طراحی هویت برند، استراتژی بازاریابی و اجرای کمپین‌های هدفمند برای افزایش سهم بازار و دیده شدن حرفه‌ای.</p>
+              <button type="button" onclick="window.radisGoToContact('برندینگ و مارکتینگ')" class="self-start text-[13px] font-semibold text-[#E0B85A] group-hover:text-[#F8F6F1] transition-colors">درخواست مشاوره این حوزه ←</button>
+            </article>
+
+            <!-- 07 -->
+            <article class="reveal-item luxury-card-dark sheen-hover group flex flex-col p-7">
+              <div class="flex items-center justify-between mb-6">
+                <div class="luxury-icon-tile w-12 h-12 flex items-center justify-center rounded-[3px] transition-transform duration-300 group-hover:scale-105">
+                  <svg class="w-6 h-6 text-[#E0B85A]" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
+                </div>
+                <span class="text-[13px] font-semibold text-[#E0B85A] font-persian-num">۰۷</span>
+              </div>
+              <h3 class="text-[18px] font-bold text-[#F8F6F1] mb-3 leading-[1.45]">آموزش تخصصی</h3>
+              <p class="text-[14px] text-[#F1F5F9]/76 leading-[1.8] mb-6 flex-1">برگزاری دوره‌ها و کارگاه‌های کاربردی در حوزه‌های بازاریابی و فروش، مارکتینگ، مدیریت منابع انسانی، مدیریت کسب‌وکار و صادرات و واردات.</p>
+              <button type="button" onclick="window.radisGoToContact('آموزش تخصصی')" class="self-start text-[13px] font-semibold text-[#E0B85A] group-hover:text-[#F8F6F1] transition-colors">درخواست مشاوره این حوزه ←</button>
+            </article>
+
+            <!-- 08 -->
+            <article class="reveal-item luxury-card-dark sheen-hover group flex flex-col p-7">
+              <div class="flex items-center justify-between mb-6">
+                <div class="luxury-icon-tile w-12 h-12 flex items-center justify-center rounded-[3px] transition-transform duration-300 group-hover:scale-105">
+                  <svg class="w-6 h-6 text-[#E0B85A]" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M17 18h1"/><path d="M12 18h1"/><path d="M7 18h1"/></svg>
+                </div>
+                <span class="text-[13px] font-semibold text-[#E0B85A] font-persian-num">۰۸</span>
+              </div>
+              <h3 class="text-[18px] font-bold text-[#F8F6F1] mb-3 leading-[1.45]">طراحی و راه‌اندازی کسب‌وکارهای صنعتی و صنفی از صفر تا صد</h3>
+              <p class="text-[14px] text-[#F1F5F9]/76 leading-[1.8] mb-6 flex-1">برنامه‌ریزی، امکان‌سنجی، تجهیز و اجرای کامل پروژه‌های راه‌اندازی کسب‌وکارهای صنعتی و صنفی تا مرحله بهره‌برداری.</p>
+              <button type="button" onclick="window.radisGoToContact('طراحی و راه‌اندازی کسب‌وکارهای صنعتی و صنفی از صفر تا صد')" class="self-start text-[13px] font-semibold text-[#E0B85A] group-hover:text-[#F8F6F1] transition-colors">درخواست مشاوره این حوزه ←</button>
+            </article>
+
+            <!-- 09 -->
+            <article class="reveal-item luxury-card-dark sheen-hover group flex flex-col p-7">
+              <div class="flex items-center justify-between mb-6">
+                <div class="luxury-icon-tile w-12 h-12 flex items-center justify-center rounded-[3px] transition-transform duration-300 group-hover:scale-105">
+                  <svg class="w-6 h-6 text-[#E0B85A]" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+                </div>
+                <span class="text-[13px] font-semibold text-[#E0B85A] font-persian-num">۰۹</span>
+              </div>
+              <h3 class="text-[18px] font-bold text-[#F8F6F1] mb-3 leading-[1.45]">تأمین مواد اولیه بخش‌های صنعتی، فولاد و ساختمان</h3>
+              <p class="text-[14px] text-[#F1F5F9]/76 leading-[1.8] mb-6 flex-1">تأمین پایدار، باکیفیت و رقابتی مواد اولیه و نهاده‌های مورد نیاز صنایع، پروژه‌های فولادی و صنعت ساختمان.</p>
+              <button type="button" onclick="window.radisGoToContact('تأمین مواد اولیه بخش‌های صنعتی، فولاد و ساختمان')" class="self-start text-[13px] font-semibold text-[#E0B85A] group-hover:text-[#F8F6F1] transition-colors">درخواست مشاوره این حوزه ←</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Subsidiaries Showcase (Light Cream) -->
+      <section id="subsidiaries" class="relative bg-luxury-cream text-[#1E293B] py-20 lg:py-28 overflow-hidden">
+        <div class="absolute inset-0 subtle-cream-grid opacity-75 pointer-events-none" aria-hidden="true"></div>
+        <div class="absolute inset-0 trade-arrows-light opacity-85 pointer-events-none" aria-hidden="true"></div>
+        <div class="absolute bottom-0 inset-x-0 h-px gold-hairline-subtle" aria-hidden="true"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8">
+          <div class="mb-14 reveal-item">
+            <p class="section-kicker text-[13px] font-semibold text-[#8E6C1F] mb-3 tracking-wide">ساختار و زیرمجموعه‌های هلدینگ</p>
+            <h2 class="text-[clamp(1.75rem,3vw,2.45rem)] font-bold text-[#0B1622]">هم‌افزایی تخصصی در <span class="text-gold-gradient-dark">چهار صنعت کلیدی</span></h2>
+            <div class="w-24 h-[2px] gold-divider-start mt-4" aria-hidden="true"></div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-7">
+            <button type="button" onclick="window.openSubsidiaryModal('commodities')" class="reveal-item luxury-card-light sheen-hover group flex flex-col sm:flex-row text-right">
+              <!-- تصویر بخش بازرگانی کالا: کشتی کانتینربر -->
+              <img src="./assets/subsidiary_commodities.jpg" alt="بازرگانی کالا" class="w-full sm:w-[42%] h-52 sm:h-auto object-cover transition-transform duration-700 group-hover:scale-105" />
+              <div class="relative z-10 p-6 flex flex-col justify-between flex-1">
+                <div>
+                  <h3 class="text-[19px] font-bold text-[#0B1622] group-hover:text-[#8E6C1F] mb-2 transition-colors">بازرگانی کالا</h3>
+                  <p class="text-[13.5px] text-[#435267] leading-[1.8]">تامین و تجارت مواد اولیه، کالاهای اساسی و تجهیزات صنعتی</p>
+                </div>
+                <span class="text-[12.5px] font-semibold text-[#0B1622] group-hover:text-[#8E6C1F] mt-5 pt-3 border-t border-[#C59D47]/25">مشاهده جزئیات ←</span>
+              </div>
+            </button>
+
+            <button type="button" onclick="window.openSubsidiaryModal('digital')" class="reveal-item luxury-card-light sheen-hover group flex flex-col sm:flex-row text-right">
+              <!-- تصویر بخش فناوری و تجارت دیجیتال -->
+              <img src="./assets/subsidiary_digital.jpg" alt="فناوری و تجارت دیجیتال" class="w-full sm:w-[42%] h-52 sm:h-auto object-cover transition-transform duration-700 group-hover:scale-105" />
+              <div class="relative z-10 p-6 flex flex-col justify-between flex-1">
+                <div>
+                  <h3 class="text-[19px] font-bold text-[#0B1622] group-hover:text-[#8E6C1F] mb-2 transition-colors">فناوری و تجارت دیجیتال</h3>
+                  <p class="text-[13.5px] text-[#435267] leading-[1.8]">توسعه زیرساخت‌های فروش فرامرزی و هوشمندسازی زنجیره تامین</p>
+                </div>
+                <span class="text-[12.5px] font-semibold text-[#0B1622] group-hover:text-[#8E6C1F] mt-5 pt-3 border-t border-[#C59D47]/25">مشاهده جزئیات ←</span>
+              </div>
+            </button>
+
+            <button type="button" onclick="window.openSubsidiaryModal('logistics')" class="reveal-item luxury-card-light sheen-hover group flex flex-col sm:flex-row text-right">
+              <!-- تصویر بخش لجستیک و حمل‌ونقل -->
+              <img src="./assets/subsidiary_logistics.jpg" alt="لجستیک و حمل‌ونقل" class="w-full sm:w-[42%] h-52 sm:h-auto object-cover transition-transform duration-700 group-hover:scale-105" />
+              <div class="relative z-10 p-6 flex flex-col justify-between flex-1">
+                <div>
+                  <h3 class="text-[19px] font-bold text-[#0B1622] group-hover:text-[#8E6C1F] mb-2 transition-colors">لجستیک و حمل‌ونقل</h3>
+                  <p class="text-[13.5px] text-[#435267] leading-[1.8]">کریدورهای ترکیبی دریایی، هوایی، ریلی و ترخیص گمرکی</p>
+                </div>
+                <span class="text-[12.5px] font-semibold text-[#0B1622] group-hover:text-[#8E6C1F] mt-5 pt-3 border-t border-[#C59D47]/25">مشاهده جزئیات ←</span>
+              </div>
+            </button>
+
+            <button type="button" onclick="window.openSubsidiaryModal('investment')" class="reveal-item luxury-card-light sheen-hover group flex flex-col sm:flex-row text-right">
+              <!-- تصویر بخش سرمایه‌گذاری: آسمان‌خراش‌های منطقه مالی -->
+              <img src="./assets/subsidiary_investment.jpg" alt="سرمایه‌گذاری" class="w-full sm:w-[42%] h-52 sm:h-auto object-cover transition-transform duration-700 group-hover:scale-105" />
+              <div class="relative z-10 p-6 flex flex-col justify-between flex-1">
+                <div>
+                  <h3 class="text-[19px] font-bold text-[#0B1622] group-hover:text-[#8E6C1F] mb-2 transition-colors">سرمایه‌گذاری</h3>
+                  <p class="text-[13.5px] text-[#435267] leading-[1.8]">مشارکت استراتژیک در طرح‌های توسعه‌ای و پروژه‌های صادرات‌محور</p>
+                </div>
+                <span class="text-[12.5px] font-semibold text-[#0B1622] group-hover:text-[#8E6C1F] mt-5 pt-3 border-t border-[#C59D47]/25">مشاهده جزئیات ←</span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Statistics / Trust Bar -->
+      <section id="stats" class="relative bg-luxury-dark-alt text-[#F1F5F9] py-20 lg:py-24 overflow-hidden">
+        <div class="absolute inset-0 trade-grid-dark opacity-45 pointer-events-none" aria-hidden="true"></div>
+        <div class="absolute top-0 inset-x-0 h-px gold-divider-center opacity-60" aria-hidden="true"></div>
+        <div class="absolute bottom-0 inset-x-0 h-px gold-divider-center opacity-60" aria-hidden="true"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8">
+          <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-12 pb-6 border-b border-[#C59D47]/20">
+            <div>
+              <p class="section-kicker text-[13px] font-medium text-[#E0B85A] mb-2.5 tracking-wide">آمار و دستاوردها</p>
+              <h2 class="text-[clamp(1.5rem,2.5vw,2.1rem)] font-bold text-[#F8F6F1]">اعتبار رادیس در <span class="text-gold-gradient">آینه اعداد</span></h2>
+            </div>
+            <p class="text-[14px] text-[#F1F5F9]/76 max-w-md leading-relaxed">نتیجه یک دهه تمرکز بر انضباط تجاری، انتخاب شرکای معتبر و اجرای دقیق تعهدات فرامرزی.</p>
+          </div>
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
+            <div class="luxury-stat-card sheen-hover flex flex-col items-start p-6 sm:p-7 rounded-[3px]">
+              <div dir="ltr" data-counter="10" data-prefix="+" class="relative z-10 text-[clamp(2.2rem,3.6vw,3.15rem)] font-extrabold text-gold-gradient font-persian-num leading-none mb-3">+۰</div>
+              <div class="relative z-10 w-10 h-px bg-[#C59D47]/45 mb-3" aria-hidden="true"></div>
+              <h3 class="relative z-10 text-[16px] font-bold text-[#F8F6F1] mb-1.5">سال تجربه</h3>
+              <p class="relative z-10 text-[13px] text-[#F1F5F9]/74">سابقه مستمر در تجارت فرامرزی</p>
+            </div>
+            <div class="luxury-stat-card sheen-hover flex flex-col items-start p-6 sm:p-7 rounded-[3px]">
+              <div dir="ltr" data-counter="45" data-prefix="+" class="relative z-10 text-[clamp(2.2rem,3.6vw,3.15rem)] font-extrabold text-gold-gradient font-persian-num leading-none mb-3">+۰</div>
+              <div class="relative z-10 w-10 h-px bg-[#C59D47]/45 mb-3" aria-hidden="true"></div>
+              <h3 class="relative z-10 text-[16px] font-bold text-[#F8F6F1] mb-1.5">کشور طرف تجاری</h3>
+              <p class="relative z-10 text-[13px] text-[#F1F5F9]/74">شبکه فعال در آسیا، اروپا و خاورمیانه</p>
+            </div>
+            <div class="luxury-stat-card sheen-hover flex flex-col items-start p-6 sm:p-7 rounded-[3px]">
+              <div dir="ltr" data-counter="200" data-prefix="+" class="relative z-10 text-[clamp(2.2rem,3.6vw,3.15rem)] font-extrabold text-gold-gradient font-persian-num leading-none mb-3">+۰</div>
+              <div class="relative z-10 w-10 h-px bg-[#C59D47]/45 mb-3" aria-hidden="true"></div>
+              <h3 class="relative z-10 text-[16px] font-bold text-[#F8F6F1] mb-1.5">پروژه موفق</h3>
+              <p class="relative z-10 text-[13px] text-[#F1F5F9]/74">قراردادهای واردات، صادرات و توسعه بازار</p>
+            </div>
+            <div class="luxury-stat-card sheen-hover flex flex-col items-start p-6 sm:p-7 rounded-[3px]">
+              <div dir="ltr" data-counter="98" data-prefix="٪" class="relative z-10 text-[clamp(2.2rem,3.6vw,3.15rem)] font-extrabold text-gold-gradient font-persian-num leading-none mb-3">٪۰</div>
+              <div class="relative z-10 w-10 h-px bg-[#C59D47]/45 mb-3" aria-hidden="true"></div>
+              <h3 class="relative z-10 text-[16px] font-bold text-[#F8F6F1] mb-1.5">رضایت شرکای تجاری</h3>
+              <p class="relative z-10 text-[13px] text-[#F1F5F9]/74">تداوم همکاری با هلدینگ‌های معتبر</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Process Timeline -->
+      <section id="process" class="relative bg-luxury-cream text-[#1E293B] py-20 lg:py-28 overflow-hidden">
+        <div class="absolute inset-0 subtle-cream-grid opacity-75 pointer-events-none" aria-hidden="true"></div>
+        <div class="absolute inset-0 trade-arrows-light opacity-85 pointer-events-none" aria-hidden="true"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8">
+          <div class="mb-16 reveal-item">
+            <p class="section-kicker text-[13px] font-semibold text-[#8E6C1F] mb-3 tracking-wide">فرآیند همکاری با رادیس</p>
+            <h2 class="text-[clamp(1.75rem,3vw,2.45rem)] font-bold text-[#0B1622]">چهار گام شفاف از ایده تا <span class="text-gold-gradient-dark">تحویل نهایی</span></h2>
+            <div class="w-24 h-[2px] gold-divider-start mt-4" aria-hidden="true"></div>
+          </div>
+
+          <div class="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-7">
+            <div class="hidden lg:block absolute top-7 right-12 left-12 h-px bg-gradient-to-l from-[#C59D47] via-[#E0B85A] to-[#C59D47]/30" aria-hidden="true"></div>
+            <div class="reveal-item group relative flex flex-col">
+              <div class="luxury-step-badge relative z-10 w-14 h-14 mb-6 flex items-center justify-center text-[#E0B85A] text-xl font-bold font-persian-num rounded-[3px]">۱</div>
+              <div class="luxury-card-light sheen-hover flex-1 p-6 rounded-[3px]">
+                <h3 class="relative z-10 text-[17px] font-bold text-[#0B1622] mb-2.5">تحلیل نیاز و مشاوره</h3>
+                <p class="relative z-10 text-[13.8px] text-[#435267] leading-[1.85]">بررسی دقیق هدف تجاری، برآورد هزینه‌ها، ارزیابی ریسک و تدوین نقشه راه متناسب با کسب‌وکار شما.</p>
+              </div>
+            </div>
+            <div class="reveal-item group relative flex flex-col">
+              <div class="luxury-step-badge relative z-10 w-14 h-14 mb-6 flex items-center justify-center text-[#E0B85A] text-xl font-bold font-persian-num rounded-[3px]">۲</div>
+              <div class="luxury-card-light sheen-hover flex-1 p-6 rounded-[3px]">
+                <h3 class="relative z-10 text-[17px] font-bold text-[#0B1622] mb-2.5">منبع‌یابی و عقد قرارداد</h3>
+                <p class="relative z-10 text-[13.8px] text-[#435267] leading-[1.85]">انتخاب معتبرترین تامین‌کنندگان یا خریداران هدف، مذاکره شرایط مالی و تنظیم قراردادهای شفاف بین‌المللی.</p>
+              </div>
+            </div>
+            <div class="reveal-item group relative flex flex-col">
+              <div class="luxury-step-badge relative z-10 w-14 h-14 mb-6 flex items-center justify-center text-[#E0B85A] text-xl font-bold font-persian-num rounded-[3px]">۳</div>
+              <div class="luxury-card-light sheen-hover flex-1 p-6 rounded-[3px]">
+                <h3 class="relative z-10 text-[17px] font-bold text-[#0B1622] mb-2.5">حمل و ترخیص تخصصی</h3>
+                <p class="relative z-10 text-[13.8px] text-[#435267] leading-[1.85]">اجرای حمل‌ونقل بهینه چندوجهی، کنترل کیفی محموله، انجام تشریفات گمرکی و بیمه کامل.</p>
+              </div>
+            </div>
+            <div class="reveal-item group relative flex flex-col">
+              <div class="luxury-step-badge relative z-10 w-14 h-14 mb-6 flex items-center justify-center text-[#E0B85A] text-xl font-bold font-persian-num rounded-[3px]">۴</div>
+              <div class="luxury-card-light sheen-hover flex-1 p-6 rounded-[3px]">
+                <h3 class="relative z-10 text-[17px] font-bold text-[#0B1622] mb-2.5">تحویل نهایی و پشتیبانی</h3>
+                <p class="relative z-10 text-[13.8px] text-[#435267] leading-[1.85]">تحویل دقیق کالا یا تکمیل فرآیند توسعه بازار همراه با پشتیبانی پس از قرارداد.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 8. Contact Section & Footer -->
+    <div id="contact" class="relative bg-luxury-dark text-[#F1F5F9] overflow-hidden">
+      <div class="absolute top-0 inset-x-0 h-px gold-divider-center opacity-65" aria-hidden="true"></div>
+      <div class="absolute inset-0 trade-grid-dark opacity-45 pointer-events-none" aria-hidden="true"></div>
+      <div class="absolute -bottom-24 right-1/4 w-[520px] h-[520px] rounded-full bg-[radial-gradient(circle,rgba(197,157,71,0.08)_0%,rgba(197,157,71,0)_70%)] pointer-events-none" aria-hidden="true"></div>
+      <section class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 py-20 lg:py-28 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 xl:gap-14">
+        <div class="lg:col-span-6 xl:col-span-5 reveal-item">
+          <p class="section-kicker text-[13px] font-medium text-[#E0B85A] mb-3 tracking-wide">تماس با ما</p>
+          <h2 class="text-[clamp(1.75rem,3vw,2.35rem)] font-bold text-[#F8F6F1] leading-[1.35] mb-5">آماده آغاز همکاری با <span class="text-gold-gradient">کسب‌وکار شما</span> هستیم</h2>
+          <div class="w-24 h-[2px] gold-divider-start mb-7"></div>
+
+          <div class="space-y-6 border-t border-white/10 pt-8 text-[15px]">
+            <div>
+              <p class="text-[12.5px] text-[#D4AF37] mb-2">شماره‌های تماس</p>
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center gap-3">
+                  <a href="tel:09923818394" dir="ltr" class="font-semibold text-[#F8F6F1] hover:text-[#E0B85A] font-persian-num">09923818394</a>
+                  <button type="button" data-copy="09923818394" class="text-[11.5px] text-[#F1F5F9]/60 hover:text-[#E0B85A]">کپی</button>
+                </div>
+                <div class="flex items-center gap-3">
+                  <a href="tel:09101104812" dir="ltr" class="font-semibold text-[#F8F6F1] hover:text-[#E0B85A] font-persian-num">09101104812</a>
+                  <button type="button" data-copy="09101104812" class="text-[11.5px] text-[#F1F5F9]/60 hover:text-[#E0B85A]">کپی</button>
+                </div>
+              </div>
+            </div>
+            <div class="pt-5 border-t border-white/8">
+              <p class="text-[12.5px] text-[#D4AF37] mb-1.5">ایمیل</p>
+              <div class="flex items-center gap-3">
+                <a href="mailto:radistrading2020@gmail.com" dir="ltr" class="text-[#F8F6F1] hover:text-[#E0B85A]">radistrading2020@gmail.com</a>
+                <button type="button" data-copy="radistrading2020@gmail.com" class="text-[11.5px] text-[#F1F5F9]/60 hover:text-[#E0B85A]">کپی</button>
+              </div>
+            </div>
+            <div class="pt-5 border-t border-white/8">
+              <p class="text-[12.5px] text-[#D4AF37] mb-1.5">نشانی دفتر مرکزی</p>
+              <p class="text-[13.5px] sm:text-[14px] lg:text-[12.5px] xl:text-[13px] lg:whitespace-nowrap text-[#F1F5F9]/90 leading-[1.85]">ایران، قم، بلوار امام رضا، مجتمع تجاری فردوس، طبقه منهای یک، پلاک&nbsp;۸</p>
+            </div>
+            <!-- لینک‌های شبکه‌های اجتماعی و پیام‌رسان‌ها — آیدی صفحات خود را در href جایگزین کنید -->
+            <div class="pt-5 border-t border-white/8">
+              <p class="text-[12.5px] text-[#D4AF37] mb-3.5">شبکه‌های اجتماعی و پیام‌رسان‌ها</p>
+              <div class="flex flex-wrap items-center gap-3">
+                <a href="https://wa.me/989101104812" target="_blank" rel="noopener noreferrer" aria-label="واتساپ" title="واتساپ" class="inline-flex items-center gap-2.5 h-11 px-3.5 bg-[#070F18] border border-white/15 hover:border-[#C59D47]/65 hover:-translate-y-0.5 transition-all duration-200 rounded-[3px]">
+                  <svg viewBox="0 0 24 24" class="w-[22px] h-[22px]" aria-hidden="true"><path fill="#25D366" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.79 14.01c-.24.68-1.42 1.3-1.95 1.38-.5.07-1.12.1-1.81-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.28 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.26.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.69-.17 1.37Z"/></svg>
+                  <span class="text-[12.5px] font-medium text-[#F1F5F9]/90 whitespace-nowrap">واتساپ</span>
+                </a>
+                <a href="https://ble.ir/sadeqkarimi" target="_blank" rel="noopener noreferrer" aria-label="بله" title="بله" class="inline-flex items-center gap-2.5 h-11 px-3.5 bg-[#070F18] border border-white/15 hover:border-[#C59D47]/65 hover:-translate-y-0.5 transition-all duration-200 rounded-[3px]">
+                  <svg viewBox="0 0 24 24" class="w-[22px] h-[22px]" aria-hidden="true"><path fill="#00B58E" d="M12 2.2C6.58 2.2 2.2 6.42 2.2 11.63c0 2.02.66 3.88 1.78 5.41l-.96 4.18a.6.6 0 0 0 .74.72l4.26-1.1c1.24.52 2.6.8 3.98.8 5.42 0 9.8-4.22 9.8-9.43 0-5.21-4.38-10.01-9.8-10.01Z"/><path fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M7.8 11.9l2.7 2.7 5.7-5.7"/></svg>
+                  <span class="text-[12.5px] font-medium text-[#F1F5F9]/90 whitespace-nowrap">بله</span>
+                </a>
+                <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="اینستاگرام" title="اینستاگرام" class="inline-flex items-center gap-2.5 h-11 px-3.5 bg-[#070F18] border border-white/15 hover:border-[#C59D47]/65 hover:-translate-y-0.5 transition-all duration-200 rounded-[3px]">
+                  <svg viewBox="0 0 24 24" class="w-[22px] h-[22px]" aria-hidden="true"><defs><linearGradient id="igBrandGradStatic" x1="2" y1="22" x2="22" y2="2" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#F58529"/><stop offset="35%" stop-color="#DD2A7B"/><stop offset="70%" stop-color="#8134AF"/><stop offset="100%" stop-color="#515BD4"/></linearGradient></defs><rect x="2.5" y="2.5" width="19" height="19" rx="5.2" fill="url(#igBrandGradStatic)"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="#FFFFFF" stroke-width="1.9"/><circle cx="17.2" cy="6.9" r="1.25" fill="#FFFFFF"/></svg>
+                  <span class="text-[12.5px] font-medium text-[#F1F5F9]/90 whitespace-nowrap">اینستاگرام</span>
+                </a>
+                <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="لینکدین" title="لینکدین" class="inline-flex items-center gap-2.5 h-11 px-3.5 bg-[#070F18] border border-white/15 hover:border-[#C59D47]/65 hover:-translate-y-0.5 transition-all duration-200 rounded-[3px]">
+                  <svg viewBox="0 0 24 24" class="w-[22px] h-[22px]" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="3.2" fill="#0A66C2"/><path fill="#FFFFFF" d="M7.65 9.85h2.15v6.85H7.65V9.85Zm1.07-3.4a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM11.2 9.85h2.06v.94h.03c.29-.54.99-1.12 2.04-1.12 2.18 0 2.59 1.44 2.59 3.3v3.73h-2.15v-3.31c0-.79-.01-1.8-1.1-1.8-1.1 0-1.27.86-1.27 1.74v3.37H11.2V9.85Z"/></svg>
+                  <span class="text-[12.5px] font-medium text-[#F1F5F9]/90 whitespace-nowrap">لینکدین</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 xl:col-span-7 reveal-item">
+          <div class="luxury-panel-dark p-6 sm:p-9 rounded-[3px]">
+            <div id="form-container">
+              <h3 class="text-[20px] font-bold text-[#F8F6F1] mb-2">فرم درخواست مشاوره</h3>
+              <p class="text-[13.5px] text-[#F1F5F9]/68 mb-6">مشخصات خود را وارد کنید تا کارشناس مربوطه با شما تماس بگیرد.</p>
+              <form id="contact-form" novalidate class="space-y-5">
+                <input id="contact-honey" type="text" name="_honey" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="contact-name" class="block text-[13px] mb-2">نام و نام خانوادگی</label>
+                    <input id="contact-name" type="text" placeholder="مثال: علی رضایی" class="w-full px-4 py-3 text-[14px] text-[#F8F6F1] bg-[#0B1622] border border-white/15 focus:border-[#E0B85A] focus:outline-none rounded-[3px]" />
+                    <p id="err-name" class="mt-1 text-[12px] text-[#F5B041]"></p>
+                  </div>
+                  <div>
+                    <label for="contact-phone" class="block text-[13px] mb-2">شماره تماس</label>
+                    <input id="contact-phone" type="tel" dir="ltr" placeholder="09123456789" class="w-full px-4 py-3 text-[14px] text-right text-[#F8F6F1] bg-[#0B1622] border border-white/15 focus:border-[#E0B85A] focus:outline-none rounded-[3px]" />
+                    <p id="err-phone" class="mt-1 text-[12px] text-[#F5B041]"></p>
+                  </div>
+                </div>
+                <div>
+                  <label for="contact-subject" class="block text-[13px] mb-2">موضوع درخواست</label>
+                  <select id="contact-subject" class="w-full px-4 py-3 text-[14px] text-[#F8F6F1] bg-[#0B1622] border border-white/15 focus:border-[#E0B85A] focus:outline-none rounded-[3px]">
+                    <option value="واردات تخصصی">واردات تخصصی</option>
+                    <option value="صادرات و بازاریابی بین‌المللی">صادرات و بازاریابی بین‌المللی</option>
+                    <option value="توسعه کسب‌وکار و سرمایه‌گذاری">توسعه کسب‌وکار و سرمایه‌گذاری</option>
+                    <option value="لجستیک و امور گمرکی">لجستیک و امور گمرکی</option>
+                    <option value="کوچ و مشاوره کسب‌وکار">کوچ و مشاوره کسب‌وکار</option>
+                    <option value="برندینگ و مارکتینگ">برندینگ و مارکتینگ</option>
+                    <option value="آموزش تخصصی">آموزش تخصصی</option>
+                    <option value="طراحی و راه‌اندازی کسب‌وکارهای صنعتی و صنفی از صفر تا صد">طراحی و راه‌اندازی کسب‌وکارهای صنعتی و صنفی از صفر تا صد</option>
+                    <option value="تأمین مواد اولیه بخش‌های صنعتی، فولاد و ساختمان">تأمین مواد اولیه بخش‌های صنعتی، فولاد و ساختمان</option>
+                    <option value="مشارکت و همکاری با هلدینگ">مشارکت و همکاری با هلدینگ</option>
+                    <option value="سایر درخواست‌ها">سایر درخواست‌ها</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="contact-message" class="block text-[13px] mb-2">پیام</label>
+                  <textarea id="contact-message" rows="4" placeholder="شرح درخواست خود را بنویسید..." class="w-full px-4 py-3 text-[14px] text-[#F8F6F1] bg-[#0B1622] border border-white/15 focus:border-[#E0B85A] focus:outline-none rounded-[3px]"></textarea>
+                  <p id="err-message" class="mt-1 text-[12px] text-[#F5B041]"></p>
+                </div>
+                <p id="err-submit" role="alert" class="hidden px-4 py-3 text-[13px] leading-[1.8] text-[#FCD385] bg-[#C59D47]/12 border border-[#C59D47]/40 rounded-[3px]"></p>
+                <button id="form-submit-btn" type="submit" class="px-8 py-3.5 text-[14.5px] font-semibold text-[#0B1622] bg-gold-gradient hover:brightness-110 transition-all rounded-[3px]">
+                  ارسال درخواست مشاوره
+                </button>
+              </form>
+            </div>
+
+            <div id="form-success" class="hidden py-10 text-center">
+              <h3 class="text-[22px] font-bold text-[#F8F6F1] mb-3">درخواست شما با موفقیت ثبت شد</h3>
+              <p id="success-detail" class="text-[15px] text-[#F1F5F9]/80 max-w-md mx-auto leading-[1.85] mb-4"></p>
+              <p id="success-ref" class="text-[13px] text-[#D4AF37] mb-7 font-persian-num"></p>
+              <button type="button" onclick="window.resetContactForm()" class="px-6 py-3 text-[13.5px] text-[#F8F6F1] border border-[#C59D47]/55 hover:border-[#E0B85A] rounded-[3px]">
+                ثبت درخواست جدید
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="relative z-10 bg-luxury-obsidian border-t border-[#C59D47]/25 py-10">
+        <div class="absolute top-0 inset-x-0 h-px gold-divider-center opacity-55" aria-hidden="true"></div>
+        <div class="max-w-7xl mx-auto px-5 sm:px-8">
+          <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
+            <div class="flex items-center gap-3.5">
+              <span class="relative inline-block w-12 h-12 overflow-hidden rounded-[3px] shrink-0 select-none" aria-hidden="true">
+                <img
+                  src="./assets/radis_logo.png"
+                  alt="لوگوی رسمی شرکت بازرگانی و توسعه کسب‌وکار رادیس"
+                  draggable="false"
+                  class="w-full h-full object-cover mix-blend-lighten brightness-110 contrast-115 pointer-events-none"
+                  style="transform-origin: center center; transform: scale(2.55) translate(-2%, 13%);"
+                />
+              </span>
+              <div>
+                <p class="text-[15px] font-bold text-[#F8F6F1]">شرکت بازرگانی و توسعه کسب‌وکار رادیس</p>
+                <p class="text-[12.5px] text-[#D4AF37]/85 mt-0.5">شریک مطمئن کسب‌وکارهای بین‌المللی</p>
+              </div>
+            </div>
+            <nav aria-label="لینک‌های پاورقی" class="flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] text-[#F1F5F9]/75">
+              <a href="#home" class="hover:text-[#E0B85A] transition-colors">خانه</a>
+              <a href="#about" class="hover:text-[#E0B85A] transition-colors">درباره ما</a>
+              <a href="#services" class="hover:text-[#E0B85A] transition-colors">حوزه‌های فعالیت</a>
+              <a href="#subsidiaries" class="hover:text-[#E0B85A] transition-colors">زیرمجموعه‌ها</a>
+              <a href="#stats" class="hover:text-[#E0B85A] transition-colors">آمار و دستاوردها</a>
+              <a href="#process" class="hover:text-[#E0B85A] transition-colors">فرآیند همکاری</a>
+              <a href="#contact" class="hover:text-[#E0B85A] transition-colors">تماس با ما</a>
+            </nav>
+          </div>
+          <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[12.5px] text-[#F1F5F9]/65">
+            <p>© ۱۴۰۵ تمامی حقوق برای شرکت بازرگانی و توسعه کسب‌وکار رادیس محفوظ است.</p>
+            <p class="text-[#D4AF37]/80">شریک مطمئن کسب‌وکارهای بین‌المللی</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Subsidiary Detail Modal -->
+    <div id="subsidiary-modal" class="hidden fixed inset-0 z-50 items-center justify-center p-4 bg-black/80 backdrop-blur-sm" onclick="window.closeSubsidiaryModal()">
+      <div class="relative w-full max-w-2xl bg-[#0B1622] border border-[#C59D47]/45 overflow-hidden" onclick="event.stopPropagation()">
+        <div class="relative h-56 bg-[#070F18]">
+          <img id="modal-img" src="" alt="" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#0B1622] via-[#0B1622]/40 to-transparent"></div>
+          <button type="button" onclick="window.closeSubsidiaryModal()" aria-label="بستن" class="absolute top-4 left-4 w-10 h-10 bg-[#0B1622]/80 border border-white/20 text-[#F8F6F1]">✕</button>
+          <div class="absolute bottom-5 right-6 left-6">
+            <p id="modal-meta" class="text-[12px] text-[#E0B85A] mb-1"></p>
+            <h3 id="modal-title" class="text-2xl font-bold text-[#F8F6F1]"></h3>
+          </div>
+        </div>
+        <div class="p-6 sm:p-8">
+          <p id="modal-desc" class="text-[15px] text-[#F1F5F9]/85 leading-[1.9] mb-6"></p>
+          <div id="modal-areas" class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-7"></div>
+          <button id="modal-cta" type="button" class="px-6 py-3 text-[14px] font-semibold text-[#0B1622] bg-gold-gradient rounded-[3px]">درخواست همکاری با این بخش</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

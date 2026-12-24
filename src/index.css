@@ -1,0 +1,337 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'IRANSans', 'Vazirmatn', sans-serif;
+  --color-navy: #0B1622;
+  --color-navy-deep: #070F18;
+  --color-navy-soft: #122132;
+  --color-obsidian: #0D0E10;
+  --color-gold: #C59D47;
+  --color-gold-light: #E0B85A;
+  --color-gold-muted: #D4AF37;
+  --color-cream: #F8F6F1;
+  --color-cream-border: #E5DEC9;
+  --color-charcoal: #1E293B;
+  --color-slate-body: #475569;
+  --color-light-ink: #F1F5F9;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'IRANSans', 'Vazirmatn', sans-serif;
+    font-feature-settings: "ss01", "tnum";
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    font-family: 'IRANSans', 'Vazirmatn', sans-serif;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, h5, h6,
+  button, input, select, textarea,
+  table, th, td, nav, a, label, span, p {
+    font-family: inherit;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+.font-persian-num {
+  font-family: 'IRANSans', 'Vazirmatn', sans-serif;
+  font-feature-settings: "ss01", "tnum";
+  font-variant-numeric: tabular-nums;
+}
+
+/* Antique gold metallic gradient surfaces */
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #C59D47 0%, #E0B85A 52%, #B88F3B 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 244, 210, 0.45), 0 8px 24px -8px rgba(197, 157, 71, 0.4);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #F1D586 50%, #C59D47 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* High-contrast antique bronze-gold gradient for light cream headings */
+.text-gold-gradient-dark {
+  background: linear-gradient(135deg, #7C5B15 0%, #B78E34 52%, #8A661A 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-divider-center {
+  background: linear-gradient(90deg, transparent 0%, rgba(197, 157, 71, 0.35) 18%, #C59D47 36%, #E0B85A 50%, #C59D47 64%, rgba(197, 157, 71, 0.35) 82%, transparent 100%);
+}
+
+.gold-divider-start {
+  background: linear-gradient(270deg, #C59D47 0%, #E0B85A 42%, rgba(197, 157, 71, 0.12) 100%);
+}
+
+.gold-hairline-subtle {
+  background: linear-gradient(90deg, transparent 0%, rgba(154, 120, 40, 0.32) 25%, rgba(197, 157, 71, 0.5) 50%, rgba(154, 120, 40, 0.32) 75%, transparent 100%);
+}
+
+/* Layered luxury section backgrounds (zero flat surfaces) */
+.bg-luxury-dark {
+  background-color: #0B1622;
+  background-image:
+    radial-gradient(60% 48% at 86% 14%, rgba(197, 157, 71, 0.095) 0%, rgba(197, 157, 71, 0) 70%),
+    radial-gradient(52% 46% at 12% 84%, rgba(30, 58, 92, 0.38) 0%, rgba(11, 22, 34, 0) 72%),
+    linear-gradient(180deg, #09131E 0%, #0B1622 48%, #08111B 100%);
+}
+
+.bg-luxury-dark-alt {
+  background-color: #0B1622;
+  background-image:
+    radial-gradient(56% 52% at 50% 48%, rgba(197, 157, 71, 0.09) 0%, rgba(197, 157, 71, 0) 68%),
+    radial-gradient(48% 44% at 14% 16%, rgba(28, 54, 86, 0.32) 0%, rgba(11, 22, 34, 0) 72%),
+    radial-gradient(48% 44% at 86% 86%, rgba(197, 157, 71, 0.06) 0%, rgba(11, 22, 34, 0) 70%),
+    linear-gradient(180deg, #0A1420 0%, #0B1622 50%, #070F18 100%);
+}
+
+.bg-luxury-obsidian {
+  background-color: #0D0E10;
+  background-image:
+    radial-gradient(45% 80% at 50% 0%, rgba(197, 157, 71, 0.07) 0%, rgba(13, 14, 16, 0) 72%),
+    linear-gradient(180deg, #101215 0%, #0D0E10 55%, #0A0B0D 100%);
+}
+
+.bg-luxury-cream {
+  background-color: #F8F6F1;
+  background-image:
+    radial-gradient(54% 48% at 14% 16%, rgba(197, 157, 71, 0.085) 0%, rgba(248, 246, 241, 0) 68%),
+    radial-gradient(48% 42% at 88% 82%, rgba(212, 175, 55, 0.075) 0%, rgba(248, 246, 241, 0) 70%),
+    linear-gradient(160deg, #FCFBF7 0%, #F5F0E5 50%, #FAF8F2 100%);
+}
+
+/* Faint dotted dot-matrix & architectural world-trade grid overlays (3-7% opacity) */
+.dotted-globe-pattern {
+  background-image: radial-gradient(rgba(212, 175, 55, 0.24) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.trade-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(224, 184, 90, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(224, 184, 90, 0.04) 1px, transparent 1px),
+    radial-gradient(rgba(224, 184, 90, 0.14) 1px, transparent 1px);
+  background-size: 84px 84px, 84px 84px, 28px 28px;
+  background-position: center center;
+}
+
+.subtle-cream-grid {
+  background-image:
+    radial-gradient(rgba(11, 22, 34, 0.055) 1px, transparent 1px),
+    linear-gradient(to right, rgba(154, 120, 40, 0.032) 1px, transparent 1px);
+  background-size: 32px 32px, 96px 96px;
+}
+
+/* Subtle repeating geometric & trade-arrow SVG watermark pattern for light sections */
+.trade-arrows-light {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120' fill='none'%3E%3Cpath d='M20 34H62M54 26L62 34L54 42' stroke='%239A7828' stroke-opacity='0.075' stroke-width='1.1' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M100 86H58M66 78L58 86L66 94' stroke='%239A7828' stroke-opacity='0.065' stroke-width='1.1' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M60 12L66 18L60 24L54 18Z' stroke='%230B1622' stroke-opacity='0.045' stroke-width='0.9'/%3E%3Ccircle cx='18' cy='96' r='2' stroke='%239A7828' stroke-opacity='0.06' stroke-width='0.9'/%3E%3Ccircle cx='102' cy='22' r='1.8' stroke='%239A7828' stroke-opacity='0.06' stroke-width='0.9'/%3E%3C/svg%3E");
+  background-size: 120px 120px;
+}
+
+/* Refined executive cards with 1px gold-tinted borders, inner highlights & layered shadows */
+.luxury-card-dark {
+  background: linear-gradient(160deg, rgba(13, 25, 40, 0.9) 0%, rgba(7, 15, 24, 0.94) 100%);
+  border: 1px solid rgba(197, 157, 71, 0.22);
+  border-top: 2px solid #C59D47;
+  box-shadow:
+    inset 0 1px 0 rgba(240, 211, 130, 0.16),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
+    0 12px 30px -14px rgba(0, 0, 0, 0.58),
+    0 2px 6px rgba(0, 0, 0, 0.24);
+  transition:
+    transform 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+    background 0.28s ease;
+}
+
+.luxury-card-dark:hover {
+  transform: translateY(-4px);
+  border-color: rgba(224, 184, 90, 0.58);
+  border-top-color: #E8C56B;
+  background: linear-gradient(160deg, rgba(18, 33, 50, 0.94) 0%, rgba(9, 19, 30, 0.96) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(248, 226, 160, 0.28),
+    0 22px 44px -18px rgba(0, 0, 0, 0.72),
+    0 0 0 1px rgba(197, 157, 71, 0.14);
+}
+
+.luxury-panel-dark {
+  background: linear-gradient(160deg, rgba(13, 25, 40, 0.92) 0%, rgba(7, 15, 24, 0.96) 100%);
+  border: 1px solid rgba(197, 157, 71, 0.28);
+  border-top: 2px solid #C59D47;
+  box-shadow:
+    inset 0 1px 0 rgba(240, 211, 130, 0.16),
+    0 22px 48px -20px rgba(0, 0, 0, 0.65),
+    0 2px 6px rgba(0, 0, 0, 0.24);
+}
+
+.luxury-card-light {
+  background: linear-gradient(165deg, #FFFFFF 0%, #FCF9F3 100%);
+  border: 1px solid rgba(197, 157, 71, 0.3);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 14px 32px -18px rgba(11, 22, 34, 0.16),
+    0 2px 6px rgba(11, 22, 34, 0.04);
+  transition:
+    transform 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.luxury-card-light:hover {
+  transform: translateY(-4px);
+  border-color: rgba(197, 157, 71, 0.72);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    0 24px 44px -20px rgba(11, 22, 34, 0.24),
+    0 0 0 1px rgba(197, 157, 71, 0.18);
+}
+
+/* Subtle diagonal metallic gold sheen sweep on hover (compositor-only) */
+.sheen-hover {
+  position: relative;
+  overflow: hidden;
+}
+
+.sheen-hover::after {
+  content: '';
+  position: absolute;
+  inset: -20% -35%;
+  pointer-events: none;
+  background: linear-gradient(
+    115deg,
+    transparent 38%,
+    rgba(240, 211, 130, 0.14) 48%,
+    rgba(255, 248, 225, 0.2) 50%,
+    rgba(240, 211, 130, 0.1) 52%,
+    transparent 62%
+  );
+  transform: translate3d(115%, 0, 0);
+  transition: transform 0.78s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+  z-index: 2;
+}
+
+.sheen-hover:hover::after {
+  transform: translate3d(-115%, 0, 0);
+}
+
+.luxury-icon-tile {
+  background: linear-gradient(145deg, rgba(16, 30, 46, 0.96) 0%, rgba(9, 18, 29, 0.98) 100%);
+  border: 1px solid rgba(197, 157, 71, 0.42);
+  box-shadow:
+    inset 0 1px 0 rgba(240, 211, 130, 0.2),
+    0 6px 16px -8px rgba(0, 0, 0, 0.55);
+}
+
+.luxury-step-badge {
+  background: linear-gradient(145deg, #102032 0%, #09131F 100%);
+  border: 1px solid #C59D47;
+  box-shadow:
+    inset 0 0 0 3px rgba(197, 157, 71, 0.16),
+    inset 0 1px 0 rgba(240, 211, 130, 0.25),
+    0 12px 24px -10px rgba(11, 22, 34, 0.32);
+  transition:
+    transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.25s ease;
+}
+
+.group:hover .luxury-step-badge {
+  transform: translateY(-2px);
+  border-color: #E0B85A;
+  box-shadow:
+    inset 0 0 0 3px rgba(224, 184, 90, 0.28),
+    0 16px 28px -10px rgba(11, 22, 34, 0.42);
+}
+
+.luxury-stat-card {
+  background: linear-gradient(165deg, rgba(14, 27, 42, 0.62) 0%, rgba(8, 16, 26, 0.46) 100%);
+  border: 1px solid rgba(197, 157, 71, 0.18);
+  box-shadow: inset 0 1px 0 rgba(240, 211, 130, 0.14);
+  transition:
+    transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.28s ease;
+}
+
+.luxury-stat-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(224, 184, 90, 0.46);
+}
+
+/* Section eyebrow accent bar */
+.section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.section-kicker::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 1.5px;
+  background: linear-gradient(270deg, #C59D47 0%, #E0B85A 65%, rgba(197, 157, 71, 0.3) 100%);
+  flex-shrink: 0;
+}
+
+/* GPU-accelerated parallax helper */
+.parallax-layer {
+  transform: translate3d(0, calc(var(--parallax-offset, 0px) * var(--parallax-factor, 0.14)), 0);
+  will-change: transform;
+}
+
+/* Scroll reveal animation (compositor-only) */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .parallax-layer {
+    transform: none;
+    will-change: auto;
+  }
+
+  .sheen-hover::after {
+    display: none;
+  }
+
+  .luxury-card-dark:hover,
+  .luxury-card-light:hover,
+  .luxury-stat-card:hover,
+  .group:hover .luxury-step-badge {
+    transform: none;
+  }
+}
